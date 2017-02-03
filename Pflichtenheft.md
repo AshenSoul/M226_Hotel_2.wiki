@@ -12,3 +12,5 @@ Programm funktioniert<br/>
 Dokumentation abschliessen<br/>
 UnitTests geschrieben <br/>
 Alle Tests sind erfolgreich
+## Lernfortschritt
+Wir haben einiges über UML gelernt. Da wir ein 3 Mann Entwicklungsteam sind und deshalb gut planend mussten haben wir gelernt wie wir richtig planen müssen.
